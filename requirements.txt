@@ -1,0 +1,13 @@
+# Numerical core (audio_io, dft, spectrogram, fingerprint, ...)
+numpy>=1.26
+scipy>=1.11
+
+# Plots for the spectrogram, evaluate.py and the report
+matplotlib>=3.8
+
+# Web app (app/) and result tables (4_Evaluation)
+streamlit>=1.30
+pandas>=2.1
+
+# Tests (tests/)
+pytest>=8.0
